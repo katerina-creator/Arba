@@ -1,0 +1,3 @@
+SELECT DISTINCT name 
+FROM portfolio 
+ORDER BY id DESC;

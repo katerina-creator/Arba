@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="main.java.controllers.TableTickersController">
+
+    <TableView fx:id="tableTickers" AnchorPane.topAnchor="0.0" AnchorPane.leftAnchor="0.0"
+               AnchorPane.rightAnchor="0.0" AnchorPane.bottomAnchor="0.0">
+        <!-- Колонки будут настроены в initializeTable() -->
+    </TableView>
+</AnchorPane>

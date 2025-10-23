@@ -1,0 +1,32 @@
+# Java build output
+/target/
+/build/
+/out/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs & tmp
+log/
+logs/
+*.log
+*.tmp
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env & secrets
+.env
+*.keystore
+*.pem
+*.p12
+
+# Vendor jars (migrate to Maven/Gradle)
+lib/

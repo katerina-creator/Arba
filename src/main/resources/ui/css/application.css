@@ -1,0 +1,142 @@
+/* application.css */
+
+/* Стиль для корневого контейнера с полупрозрачным фоном */
+.root {
+    -fx-background-color: #BFD7EA; 
+}
+
+ .tabpane .text {
+ 	-fx-control-inner-background: #BFD7EA; 
+    -fx-border-color: #BFD7EA;
+    -fx-font-family: "Roboto", sans-serif;
+    -fx-font-size: 18px; 
+}
+
+.custom-table-view .custom-table-cell .text  .custom-textfield .text .custom-combo-box .custom-combo-box .text .custom-radio-button .custom-radio-button .text .custom-hyperlink .custom-table-view .column-header .text .custom-combo-box.custom-scroll-bar {
+    -fx-border-color: #BFD7EA;
+    -fx-background-radius: 5;
+    -fx-font-family: "Roboto", sans-serif; 
+    -fx-font-size: 14px; 
+    -fx-alignment: left;
+}
+
+.custom-hyperlink {
+    -fx-text-fill: #0000FF;   
+    -fx-cursor: hand;       
+}
+
+.custom-hyperlink:hover {
+    -fx-text-fill: #FF4500; 
+    -fx-underline: true;    
+}
+
+
+/* Радиус и отступы для всех основных контейнеров */
+.custom-hbox, .custom-vbox {
+    -fx-background-color: #BFD7EA; 
+    -fx-alignment: center;
+    -fx-background-radius: 5;  
+}
+
+/* Стили для TextArea */
+.custom-text-area {
+    -fx-background-color: #A8D5BA;
+    -fx-background-radius: 5; 
+    -fx-padding: 0; 
+}
+
+/* Основной стиль для TabPane */
+.tab-pane {
+    -fx-background-color: #BFD7EA; 
+    -fx-padding: 0; 
+}
+
+/* Стиль для заголовков вкладок */
+.custom-tab-pane .custom-tab-header-area {
+    -fx-background-color: #BFD7EA;
+    -fx-padding: 0 0 0 0; 
+}
+
+.custom-tab-pane .custom-tab {
+    -fx-background-color: #BFD7EA; 
+    -fx-background-radius: 0; 
+    -fx-padding: 5; 
+    -fx-text-fill: #FFFFFF; 
+    -fx-border-color: rgba(0, 0, 0, 0.2); 
+    -fx-border-width: 0 0 1 0;
+    -fx-border-radius: 0;
+}
+
+.custom-tab-pane .custom-tab:hover {
+    -fx-background-color: transparent;
+    -fx-background-radius: 5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 5, 0, 1, 1);
+    -fx-padding: 0;
+}
+
+/* Активная вкладка */
+.custom-tab-pane .custom-tab:selected {
+    -fx-background-color: #BFD7EA; 
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Тонкие границы между вкладками */
+.custom-tab-pane .custom-tab {
+    -fx-border-color: rgba(0, 0, 0, 0.1); 
+    -fx-border-width: 0 1 0 0; 
+}
+
+/* Область контента вкладок */
+.custom-tab-pane .custom-tab-content-area {
+    -fx-background-color: #BFD7EA; 
+    -fx-padding: 0; 
+    -fx-border-color: rgba(0, 0, 0, 0.2); 
+    -fx-border-width: 1; 
+    -fx-border-radius: 0; 
+}
+
+/* Основной стиль TableView */
+.custom-table-view {
+    -fx-background-color: #BFD7EA; 
+    -fx-border-color: #BFD7EA;
+    -fx-border-width: 1; 
+    -fx-border-radius: 5; 
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 5, 0, 2, 2); 
+    -fx-padding: 5; 
+}
+
+/* Общий стиль для ячеек */
+.table-row-cell {
+    -fx-background-color: #BFD7EA; 
+    -fx-border-color: #BFD7EA;
+}
+
+/* Общий стиль для ячеек */
+.table-row-cell:selected {
+    -fx-background-color: #D3D3D3; 
+     -fx-border-color: #BFD7EA;
+}
+
+/* Заголовки колонок */
+.custom-table-view .column-header {
+    -fx-control-inner-background: #BFD7EA; 
+    -fx-border-color: #BFD7EA;
+}
+
+.positive-cell {
+    -fx-text-fill: green;
+    -fx-font-weight: bold;
+}
+
+.negative-cell {
+    -fx-text-fill: red;
+    -fx-font-weight: bold;
+}
+
+/* Стили для LineChart */
+.custom-line-chart {
+    -fx-background-color: #BFD7EA; 
+    -fx-background-radius: 5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 5, 0, 1, 1);
+    -fx-padding: 0; 
+}

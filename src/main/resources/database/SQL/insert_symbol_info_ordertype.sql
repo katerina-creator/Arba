@@ -1,0 +1,1 @@
+INSERT INTO symbol_info_order_types (symbol_id, orderType) VALUES (?, ?)

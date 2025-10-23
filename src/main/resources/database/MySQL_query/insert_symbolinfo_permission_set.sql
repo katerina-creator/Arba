@@ -1,0 +1,1 @@
+INSERT INTO symbol_info_permission_sets (symbol_id, permissionSet) VALUES (?, ?)

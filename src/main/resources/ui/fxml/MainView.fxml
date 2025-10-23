@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+
+<BorderPane xmlns="http://javafx.com/javafx/15.0.1" 
+			xmlns:fx="http://javafx.com/fxml/1" 
+			fx:controller="main.java.controllers.MainViewController"
+			fx:id="rootPane"
+			>
+    <top>
+        <HBox>
+		    
+        </HBox>
+    </top>
+
+    <center>     
+	        <HBox fx:id="hbooxExchangeInfo">
+	        
+	        	<!-- Первая часть:-->
+	            <VBox>                
+	            	<Hyperlink text="Обновить ExchangeInfo" fx:id="linkUpdateExchangeInfo" onAction="#handleUpdateExchangeInfo"/>						            	              				
+	                    <!-- Таблица информации -->
+	                    <AnchorPane fx:id="summaryPaneContainer" VBox.vgrow="ALWAYS"/>            	   
+	            </VBox>
+	
+	            <!-- Вторая часть:-->
+	            <VBox>	 	
+		            <HBox>					   	
+						    <!-- Комбобокс для выбора основного и тестового сервера -->
+						    <ComboBox fx:id="cmbxServersName" prefWidth="400.0" />
+						    <Hyperlink text="Запросить данные" fx:id="linkGetTickers" onAction="#handleGetTickers"/>    
+					</HBox>						    	                	            		            		          
+	            	
+	            	<!-- Таблица актуального списка валют для запроса тикеров -->
+	            	<AnchorPane fx:id="tickersPaneContainer" VBox.vgrow="ALWAYS" />        	               
+	            </VBox>
+			 
+	        </HBox>
+    </center>
+
+    <bottom>
+        <!-- TextArea для отображения лога -->
+        <TextArea fx:id="textAreaLog" />
+    </bottom>
+    
+</BorderPane>

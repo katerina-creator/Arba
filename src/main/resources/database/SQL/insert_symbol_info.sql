@@ -1,0 +1,2 @@
+INSERT INTO symbol_info (symbol, status, baseAsset, baseAssetPrecision, quoteAsset, quoteAssetPrecision, icebergAllowed, ocoAllowed, 
+isSpotTradingAllowed, isMarginTradingAllowed, defaultSelfTradePreventionMode) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)

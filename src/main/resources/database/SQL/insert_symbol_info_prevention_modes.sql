@@ -1,0 +1,1 @@
+INSERT INTO symbol_info_allowed_self_trade_prevention_modes (symbol_id, preventionMode) VALUES (?, ?)
