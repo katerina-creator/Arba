@@ -1,6 +1,8 @@
 # compiled & config bin folder
 /bin/
 
+src/log/
+
 # Compiled class file
 *.class
 
